@@ -779,6 +779,24 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 21,
+        "title": "Eindelijk weer op weg!",
+        "date": "30 november 2026",
+	"locations": [
+    	{ "lat": 46.7791, "lng": 4.8664 }
+	],
+        "blocks": [
+            {
+                "type": "image",
+                "src": "assets/images/saone.png"
+            },
+            {
+                "type": "text",
+                "content": "Zoals de vorige keer gezegd, plannen wijzigen voortdurend! Niet alleen ben ik deze maand eerst langer in Duitsland gebleven dan gepland, daarna duurde ook mijn verblijf in Nederland wat langer omdat er nog extra reparaties aan de camper moesten gebeuren. Met een tweedehands voertuig moet je altijd rekening houden met wat extra onderhoud, en hoewel het niet ideaal is vind ik dat ook niet het ergste. In de eerste plaats wil ik de camper ook motorisch goed onderhouden, en bovendien vind ik in het algemeen ook dat onderhouden en repareren hoger aangeslagen moet worden dan nieuw kopen. Er wordt al meer dan genoeg weggegooid, om daarin een goed voorbeeld te geven vind ik het niet zo erg om iets meer aan onderhoud uit te besteden. En ik heb het bijkomende voordeel dat ik nu redelijk flexibel ben, als de camper zo in reparatie is, verblijf ik gewoon in het 'hotel' familie :)\nMaar nu ben ik wel blij dat ik eindelijk toch op weg ben! Vooral ook omdat het weer in Nederland en België mij wat te koud werd. Nu dus een lange reis door Frankrijk, met als doel de Middellandse Zee kust, om daarna de kust te volgen tot het zuiden van Spanje."
+            }
+        ]
     }
 
 

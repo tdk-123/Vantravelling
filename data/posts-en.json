@@ -774,6 +774,24 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 21,
+        "title": "Eindelijk weer op weg!",
+        "date": "30 november 2026",
+	"locations": [
+    	{ "lat": 46.7791, "lng": 4.8664 }
+	],
+        "blocks": [
+            {
+                "type": "image",
+                "src": "assets/images/saone.png"
+            },
+            {
+                "type": "text",
+                "content": "As I mentioned last time, plans are constantly changing! Not only did I at the beginning of this month stay in Germany longer than originally intended, also my stay in the Netherlands was extended because the van required some additional repairs. With a second-hand vehicle, you always have to account for some extra maintenance; while it’s not ideal, it’s certainly not the end of the world. First and foremost, I want to ensure the camper is well-maintained and, more generally, I believe that maintaining and repairing things should be valued more highly than simply buying new. Far too much gets thrown away nowadays, so I don’t mind spending a bit more on maintenance if it sets a good example. Plus, I have the added advantage of being quite flexible; whenever the camper is in for repairs, I can simply stay at the 'hotel' family's place! :)\nBut now, I’m just happy to finally be on the road again! Especially since the weather in the Netherlands and Belgium was starting to get a bit too cold for me. So, now I’m on a long journey through France, heading toward the Mediterranean coast, from where I plan to follow the shoreline all the way down to the south of Spain."
+            }
+        ]
     }
 
 
