@@ -799,7 +799,7 @@
         "date": "December 5, 2026",
 	"locations": [
     	{ "lat": 43.1847, "lng": 3.0037, "img": "assets/images/narbonne1.png"  },
-    	{ "lat": 43.2065, "lng": 2.3639, "img": "assets/images/carcassone1.png"  },
+    	{ "lat": 43.2065, "lng": 2.3639, "img": "assets/images/carcassonne1.png"  },
     	{ "lat": 42.6939, "lng": 2.8948, "img": "assets/images/perpignan1.png"  },
     	{ "lat": 42.4395, "lng": 3.1768, "img": "assets/images/capcerbere2.png"  },
     	{ "lat": 42.4349, "lng": 3.1596, "img": "assets/images/border.png"  },
