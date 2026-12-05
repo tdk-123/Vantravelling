@@ -792,6 +792,52 @@
                 "content": "As I mentioned last time, plans are constantly changing! Not only did I at the beginning of this month stay in Germany longer than originally intended, also my stay in the Netherlands was extended because the van required some additional repairs. With a second-hand vehicle, you always have to account for some extra maintenance; while it’s not ideal, it’s certainly not the end of the world. First and foremost, I want to ensure the camper is well-maintained and, more generally, I believe that maintaining and repairing things should be valued more highly than simply buying new. Far too much gets thrown away nowadays, so I don’t mind spending a bit more on maintenance if it sets a good example. Plus, I have the added advantage of being quite flexible; whenever the camper is in for repairs, I can simply stay at the 'hotel' family's place! :)\nBut now, I’m just happy to finally be on the road again! Especially since the weather in the Netherlands and Belgium was starting to get a bit too cold for me. So, now I’m on a long journey through France, heading toward the Mediterranean coast, from where I plan to follow the shoreline all the way down to the south of Spain."
             }
         ]
+    },
+    {
+        "id": 22,
+        "title": "South France",
+        "date": "December 5, 2026",
+	"locations": [
+    	{ "lat": 43.1847, "lng": 3.0037, "img": "assets/images/narbonne1.png"  },
+    	{ "lat": 43.2065, "lng": 2.3639, "img": "assets/images/carcassone1.png"  },
+    	{ "lat": 42.6939, "lng": 2.8948, "img": "assets/images/perpignan1.png"  },
+    	{ "lat": 42.4395, "lng": 3.1768, "img": "assets/images/capcerbere2.png"  },
+    	{ "lat": 42.4349, "lng": 3.1596, "img": "assets/images/border.png"  },
+    	{ "lat": 42.1345, "lng": 3.1208, "img": "assets/images/empuries2.png"  }
+	],
+        "blocks": [
+            {
+                "type": "image",
+                "src": "assets/images/carcassonne1.png"
+            },
+            {
+                "type": "text",
+                "content": "A week on the road already! After some final visits to friends, I made my way through France over the course of a few days, taking the opportunity to explore several historic sites in the south: an impressive cathedral, an ancient fortified town, and medieval palaces. From there, I crossed into Spain, where I found a unique coastal spot featuring the remains of both a Greek port city (dating from roughly the 6th to the 2nd century BC) and, just a hundred meters further inland, a later Roman city (spanning from about the 2nd century BC to the 6th century AD).\nBeyond visiting tourist attractions, I’m also settling back into daily life in the van. Confirming that I’ve packed everything I need, gauging which temperatures are still comfortable, and deciding when to head further south. I’ll be having someone visiting for a few days next week, so I’ll be staying in the vicinity of Barcelona for the time being, and another blogpost will come again in two weeks."
+            {
+                "type": "gallery",
+                "images": [
+                    {   "src": "assets/images/narbonne1.png", "alt": "One of the most impressive cathedrals I have ever visited, the typical Gothic style with high windows providing light from above"},
+                    {   "src": "assets/images/narbonne2.png", "alt": "From the outside, the cathedral looks less remarkable."},
+                    {   "src": "assets/images/narbonne3.png", "alt": "A medieval palace in Narbonne, with 21st century Christmas decoration"},
+                    {   "src": "assets/images/carcassonne1.png", "alt": "The ancient fortified town of Carcassonne"},
+                    {   "src": "assets/images/carcassonne2.png", "alt": "These towers are originally Roman, and were restored in the nineteenth century."},
+                    {   "src": "assets/images/carcassonne3.png", "alt": "The church in old Carcassonne is not originally Gothic, but rather Romanesque, featuring thick pillars and rounded arches (11th-12th century). The choir, visible at the back of this photo, does have a later addition of tall Gothic windows. (13th century)"},
+                    {   "src": "assets/images/carcassonne4.png", "alt": "Old Carcassonne as seen from the bridge over the Aude River"},
+                    {   "src": "assets/images/carcassonne5.png", "alt": "View of the modern part of Carcassonne from the fortified city"},
+                    {   "src": "assets/images/perpignan1.png", "alt": "In the last town along the French coast, Perpignan, lies a medieval castle: the mainland stronghold of the King of Majorca."},
+                    {   "src": "assets/images/perpignan2.png", "alt": "The castle courtyard. The many different types of stone used here are impressive."},
+                    {   "src": "assets/images/capcerbere1.png", "alt": "A lighthouse on the last headland in France"},
+                    {   "src": "assets/images/capcerbere2.png", "alt": "Impressive rockformations"},
+                    {   "src": "assets/images/capcerbere3.png", "alt": "Walking along the coast, a view into the abyss"},
+                    {   "src": "assets/images/border.png", "alt": "On the border between France and Spain, there are photographs from 1939: a time when, at the end of the Spanish Civil War, hundreds of thousands of people fled to France, including along this very route."},
+                    {   "src": "assets/images/empuries1.png", "alt": "Greek city walls from the 2nd century BC"},
+                    {   "src": "assets/images/empuries2.png", "alt": "The remains of the ancient Greek city, with the Mediterranean Sea in the background"},
+                    {   "src": "assets/images/empuries3.png", "alt": "A little further from the coast lie the remains of the Roman city that subsequently developed on this site. Here is the city wall."},
+                    {   "src": "assets/images/empuries4.png", "alt": "A partial reconstruction of the impressive forum of the Roman city"},
+                    {   "src": "assets/images/strand3.png", "alt": "Stopping by the beach at the end of the day. Not the right weather for a swim, but perhaps another time. A New Year’s Day plunge is a bit more comfortable here than it is in the Netherlands."}
+                ]
+            }
+        ]
     }
 
 

@@ -794,7 +794,53 @@
             },
             {
                 "type": "text",
-                "content": "Zoals de vorige keer gezegd, plannen wijzigen voortdurend! Niet alleen ben ik deze maand eerst langer in Duitsland gebleven dan gepland, daarna duurde ook mijn verblijf in Nederland wat langer omdat er nog extra reparaties aan de camper moesten gebeuren. Met een tweedehands voertuig moet je altijd rekening houden met wat extra onderhoud, en hoewel het niet ideaal is vind ik dat ook niet het ergste. In de eerste plaats wil ik de camper ook motorisch goed onderhouden, en bovendien vind ik in het algemeen ook dat onderhouden en repareren hoger aangeslagen moet worden dan nieuw kopen. Er wordt al meer dan genoeg weggegooid, om daarin een goed voorbeeld te geven vind ik het niet zo erg om iets meer aan onderhoud uit te besteden. En ik heb het bijkomende voordeel dat ik nu redelijk flexibel ben, als de camper zo in reparatie is, verblijf ik gewoon in het 'hotel' familie :)\nMaar nu ben ik wel blij dat ik eindelijk toch op weg ben! Vooral ook omdat het weer in Nederland en België mij wat te koud werd. Nu dus een lange reis door Frankrijk, met als doel de Middellandse Zee kust, om daarna de kust te volgen tot het zuiden van Spanje."
+                "content": "Zoals de vorige keer gezegd, plannen wijzigen voortdurend! Niet alleen ben ik deze maand eerst langer in Duitsland gebleven dan gepland, daarna duurde ook mijn verblijf in Nederland wat langer omdat er nog extra reparaties aan de camper moesten gebeuren. Met een tweedehands voertuig moet je altijd rekening houden met wat extra onderhoud, en hoewel het niet ideaal is, vind ik dat ook niet het ergste. In de eerste plaats wil ik de camper ook motorisch goed onderhouden, en bovendien vind ik in het algemeen dat onderhouden en repareren hoger aangeslagen moet worden dan nieuw kopen. Er wordt al meer dan genoeg weggegooid, om daarin een goed voorbeeld te geven vind ik het niet zo erg om iets meer aan onderhoud te besteden. En ik heb het bijkomende voordeel dat ik nu redelijk flexibel ben, als de camper zo in reparatie is, verblijf ik gewoon in het 'hotel' familie :)\nMaar nu ben ik wel blij dat ik eindelijk toch op weg ben! Vooral ook omdat het weer in Nederland en België mij wat te koud werd. Nu dus een lange reis door Frankrijk, met als doel de Middellandse Zee kust, om daarna de kust te volgen tot het zuiden van Spanje."
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "title": "Zuid-Frankrijk",
+        "date": "7 december 2026",
+	"locations": [
+    	{ "lat": 43.1847, "lng": 3.0037, "img": "assets/images/narbonne1.png"  },
+    	{ "lat": 43.2065, "lng": 2.3639, "img": "assets/images/carcassone1.png"  },
+    	{ "lat": 42.6939, "lng": 2.8948, "img": "assets/images/perpignan1.png"  },
+    	{ "lat": 42.4395, "lng": 3.1768, "img": "assets/images/capcerbere2.png"  },
+    	{ "lat": 42.4349, "lng": 3.1596, "img": "assets/images/border.png"  },
+    	{ "lat": 42.1345, "lng": 3.1208, "img": "assets/images/empuries2.png"  }
+	],
+        "blocks": [
+            {
+                "type": "image",
+                "src": "assets/images/carcassonne1.png"
+            },
+            {
+                "type": "text",
+                "content": "Ondertussen alweer een week op weg! Laatste bezoeken aan vrienden, dan in enkele dagen door Frankrijk, met in het zuiden de gelegenheid genomen om verschillende historische plekken te bezoeken. Een indrukwekkende kathedraal, een oude vestingstad, middeleeuwse paleizen, en dan naar Spanje waar aan de kust een unieke plek is met restanten van zowel een Griekse havenstad (ca. 6e-2e eeuw v. Chr), als honderd meter verder van de kust een latere Romeinse stad (ca. 2 eeuw v. Chr. - 6 eeuw na Chr.).\nNaast het bezoeken van toeristische plekken is het ook weer gewend raken aan het dagelijkse leven in de camper, merken dat alles wat je nodig hebt inderdaad mee is, zien welke temperaturen nog goed te doen zijn, en wanneer ik verder naar het zuiden zal trekken. Maar volgende week krijg ik nog enkele dagen bezoek, dus dan ben ik nog in de buurt van Barcelona. Een volgende update volgt daarom over twee weken."
+            {
+                "type": "gallery",
+                "images": [
+                    {   "src": "assets/images/narbonne1.png", "alt": "Eén van de meest indrukwekkende kathedralen die ik ooit bezocht heb, de typisch gotische stijl met hoge ramen licht geven van boven"},
+                    {   "src": "assets/images/narbonne2.png", "alt": "De kathedraal ziet er vanbuiten minder bijzonder uit"},
+                    {   "src": "assets/images/narbonne3.png", "alt": "Een middeleeuws paleis in Narbonne, met 21e eeuwse kerstdecoratie"},
+                    {   "src": "assets/images/carcassonne1.png", "alt": "De oude vestingstad Carcassonne"},
+                    {   "src": "assets/images/carcassonne2.png", "alt": "Deze torens zijn oorspronkelijk Romeins, en gerestaureerd in de negentiende eeuw"},
+                    {   "src": "assets/images/carcassonne3.png", "alt": "De kerk in het oude Carcassonne is oorspronkelijk niet gotisch, maar romaans met dikke pilaren en ronde bogen (11e-12e eeuw). Het koor achteraan in deze foto heeft wel later toegevoegde hoge gotische ramen. (13e eeuw)"},
+                    {   "src": "assets/images/carcassonne4.png", "alt": "Het oude Carcassonne gezien vanaf de brug over de rivier Aude"},
+                    {   "src": "assets/images/carcassonne5.png", "alt": "Blik op het moderne deel van Carcassonne vanuit de vestingstad"},
+                    {   "src": "assets/images/perpignan1.png", "alt": "In het laatste stadje langs de Franse kust, Perpignan, een middeleeuws kasteel: de vestiging op het vasteland van de koning van Majorca"},
+                    {   "src": "assets/images/perpignan2.png", "alt": "Het binnenplein van het kasteel. Indrukwekkend zijn de vele verschillende soorten stenen die hier gebruikt zijn"},
+                    {   "src": "assets/images/capcerbere1.png", "alt": "Een vuurtoren op de laatste kaap in Frankrijk"},
+                    {   "src": "assets/images/capcerbere2.png", "alt": "Indrukwekkende rotsformaties"},
+                    {   "src": "assets/images/capcerbere3.png", "alt": "Wandelend langs de kust, een blik in de afgrond"},
+                    {   "src": "assets/images/border.png", "alt": "Op de grens van Frankrijk met Spanje staan er foto's uit 1939, toen aan het einde van de Spaanse burgeroorlog honderdduizenden vluchtten naar Frankrijk, onder andere via deze weg"},
+                    {   "src": "assets/images/empuries1.png", "alt": "Griekse stadsmuren uit de 2e eeuw v. Chr."},
+                    {   "src": "assets/images/empuries2.png", "alt": "De resten van de oude Griekse stad, met de Middellandse Zee op de achtergrond"},
+                    {   "src": "assets/images/empuries3.png", "alt": "Iets verder van de kust liggen de resten van de Romeinse stad, die daarna op deze plaats ontstond. Hier de stadsmuur"},
+                    {   "src": "assets/images/empuries4.png", "alt": "Een gedeeltelijke reconstructie van het indrukwekkende forum van de Romeinse stad"},
+                    {   "src": "assets/images/strand3.png", "alt": "Aan het eind van de dag nog even langs het strand. Geen weer om te zwemmen, maar wellicht later nog eens. Een nieuwjaarsduik is hier iets beter te doen dan in Nederland"}
+                ]
             }
         ]
     }
