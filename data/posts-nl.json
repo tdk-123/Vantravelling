@@ -844,6 +844,96 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 23,
+        "title": "Girona en Barcelona",
+        "date": "19 december 2026",
+	"locations": [
+    	{ "lat": 41.9815, "lng": 2.8258, "img": "assets/images/girona1.png"}, 
+    	{ "lat": 41.4039, "lng": 2.1738, "img": "assets/images/sagradafamilia18.png"},
+    	{ "lat": 41.2677, "lng": 1.9919, "img": "assets/images/girl.png"}, 
+    	{ "lat": 41.3141, "lng": 1.9572, "img": "assets/images/castle5.png"},
+    	{ "lat": 41.2029, "lng": 1.5689, "img": "assets/images/castle4.png"}
+	],
+        "blocks": [
+            {
+                "type": "image",
+                "src": "assets/images/sagradafamilia18.png",
+                "alt": "Luggage"
+            },
+            {
+                "type": "text",
+                "content": "Twee weken zijn voorbij gevlogen, zoveel foto's om te laten zien! De afgelopen twee weken heb ik zoveel plekken bezocht, de komende weken zal het iets rustiger zijn. En met volgend weekend kerstfeest, komt de volgende post weer over twee weken. In het nieuwe jaar dus, bij leven en welzijn.\nDe eerste stad waar ik langs kwam is Girona. Een indrukwekkende kathedraal, de middelste ruimte tussen de pilaren is maar liefst 23 meter breed, geen enkele gothische kathedraal heeft een breder middenschip. Bovendien was er in een zijvleugel van de kathedraal een museum, met enkele interessante voorwerpen."
+            },
+            {
+                "type": "gallery",
+                "images": [
+                    {   "src": "assets/images/girona1.png", "alt": "Voorkant van de kathedraal"},
+                    {   "src": "assets/images/girona2.png", "alt": "Mijn camera kan niet alle belichting zo goed aan, maar je ziet hier iets van de breedte van de kathedraal"},
+                    {   "src": "assets/images/girona3.png", "alt": "De bouwstijl is gothisch (12e-13e eeuw), maar de invulling van deze nissen is baroque, een weelderigheid die voor de katholieken deels een reactie was op de soberheid van protestanten"},
+                    {   "src": "assets/images/girona4.png", "alt": "Een origineel glas-in-lood raam uit de 14e eeuw"},
+                    {   "src": "assets/images/girona5.png", "alt": "Voor mij het indrukwekkendste stuk uit het museum, het 'Scheppingstapijt', een kleed van 3,65m bij 4,70m dat het scheppingsverhaal verteld. Ruim 900 jaar oud, en nog zo goed bewaard gebleven"},
+                    {   "src": "assets/images/girona6.png", "alt": "Detail van het tapijt, de vertaling van de Latijnse tekst is: Maar voor Adam werd er geen helper gevonden zoals hijzelf"},
+                    {   "src": "assets/images/girona7.png", "alt": "Tweede detail van het tapijt, met de tekst: Toen liet God een diepe slaap over Adam vallen, en toen hij sliep, nam Hij één van zijn ribben"},
+                    {   "src": "assets/images/girona8.png", "alt": "Ook in het museum, een examplaar van het Beatus boek, een middeleeuws commentaar op het bijbelboek Openbaring"},
+                    {   "src": "assets/images/girona9.png", "alt": "Het Joodse museum beschrijft de bloeiende Joodse gemeenschap die hier ontstond rond het jaar 1000. Dit duurde tot 1492, toen Joden gedwongen werden zich tot het christendom te bekeren"},
+                    {   "src": "assets/images/girona10.png", "alt": "Een Joodse boekrol"},
+                    {   "src": "assets/images/girona11.png", "alt": "Ruïnes van een Romeinse muur op de top van een heuvel"},
+                    {   "src": "assets/images/girona12.png", "alt": "Een andere kerk in Girone, met langs het water herfstkleuren in de winter"}
+                ]
+            },
+            {
+                "type": "text",
+                "content": "De volgende stad was Barcelona, maar voor ik de stad zelf bezocht, kreeg ik bezoek :). Wandelen langs het strand, en wandelingen door de heuvels. En soms gebeuren er onverwachte dingen, bleek dat ik net toen ook een Spaanse schone tegenkwam en daar prompt verliefd op werd, zie de laatste foto!"
+            },
+            {
+                "type": "gallery",
+                "images": [
+                    {   "src": "assets/images/strand4.png", "alt": "Soms moet je over rotsen klauteren om het strand te bereiken, nog ten noorden van Barcelona"},
+                    {   "src": "assets/images/strand2.png", "alt": "En soms is er een ruim strand zoals hier, net ten zuiden van Barcelona"},
+                    {   "src": "assets/images/sunset4.png", "alt": "Zonsondergang"},
+                    {   "src": "assets/images/sunset2.png", "alt": "."},
+                    {   "src": "assets/images/sunset3.png", "alt": "Een half uur na zonsondergang"},
+                    {   "src": "assets/images/castle5.png", "alt": "Bergwandeling naar 'Castel d'Ermprunya'"},
+                    {   "src": "assets/images/flowers2.png", "alt": "Bloemen in december"},
+                    {   "src": "assets/images/arc.png", "alt": "Bijzondere rotsformaties"},
+                    {   "src": "assets/images/rock.png", "alt": "Een grot met speciaal gevormd gesteente"},
+                    {   "src": "assets/images/girl.png", "alt": "Ik geef eerlijk toe, dit is de eerste foto die ik voor deze blog van Google gehaald heb. Tijdens het rijden een foto maken van dit kunstwerk op het midden van de rotonde vond ik wat te riskant"}
+                ]
+            },
+            {
+                "type": "text",
+                "content": "En dan komt tot slot het hoogtepunt: de Sagrada Familia in Barcelona. Opnieuw een kathedraal, maar geen middeleeuwse, maar een modern kunstwerk dat na bijna 150 jaar nog steeds in niet afgebouwd is. Tickets zijn weken op voorhand al uitverkocht, maar ik had het geluk dat er in de ochtend dat ik Barcelona in ging toch nog nieuwe tickets vrij kwamen. Toen ik aan de buitenkant eromheen liep, was het indrukwekkend, maar het toeristische karakter van de omgeving schrikte me eerder af. Maar als je binnenkomt, dan is dat zo indrukwekkend dat al die andere overwegingen wegvallen. En als je het gebouw beter begint te kennen, dan neemt je bewondering alleen maar toe.\nDe bouw begon in 1882, en een jaar later ontfermde de architect Gaudí zich over het project, waar hij zijn levenswerk van maakte. Het eerste dat opvalt binnen zijn de pilaren, die als bomen hun takken omhoog uitspreiden. Dit is niet alleen esthetisch, maar ook symbolich indrukwekkend. Gaudí werkt voortdurend met de natuur als leermeester, op zo'n manier dat hij zich erop afstemt. De hoogte van de kathedraal inclusief het kruis op de hoogste toren is 172,5 meter (deze hoogte werd dit jaar pas bereikt). De betekenis hiervan is dat de heuvel aan de kust van Barcelona, Montjuïc, net een meter hoger is. Voor Gaudí kon een mensenwerk niet hoger reiken dan een werk van God in de natuur. De hele kathedraal zit boordevol met bijbelse symboliek en verhalen. Dat begint al met de 18 torens, de hoogste die Jezus symboliseert, de één na hoogste toren voor Maria, dan nog vier centrale torens voor de evangelisten, en tenslotte aan drie zijden een facade met ieder vier torens, voor de twaalf apostelen. De laatste van de drie, de 'glorie-facade' die het de weg tot verlossing door het evangelie toont, is nog in aanbouw. De 'geboorte-facade' en 'lijdens-facade' zijn al wel te bewonderen, en zijn inhoudelijk het indrukwekkendste van het hele gebouw. Esthetisch zijn er binnen de glas-in-lood ramen die het zonlicht op weergaloze wijze naar binnen laten vallen, maar de beeldhouwerken in de beide facaden zijn qua betekenis belangrijker. Zoals in de foto's te zien is, worden er allerlei bijbelverhalen over de geboorte en het lijden en stervan van Jezus getoond. Maar let vooral ook op hoe de figuren afgebeeld zijn, en het grote verschil tussen de twee facaden. In de geboorte-facade zijn de figuren meer natuurlijk afgebeeld, in de lijdens-facade zijn het onnatuurlijk strakke vlakken en hoeken. Het doet denken aan moderne stromingen zoals het kubisme, of Picasso's schilderij 'Guernica'. De figuren geven het lijden aangrijpend weer, zoals Gaudí oorspronkelijk bedoeld heeft, als iets dat angst en schrik geeft. De grootsheid van dit gebouw zit voor mij uiteindelijk hierin, dat het de natuur toont, zowel in het lieflijke van de geboorte alsook in alle intensiteit van lijden en dood."
+            },
+            {
+                "type": "gallery",
+                "images": [
+                    {   "src": "assets/images/sagradafamilia21.png", "alt": "De toeristische omgeving buiten"},
+                    {   "src": "assets/images/sagradafamilia16.png", "alt": "Het bos van pilaren met het binnenvallende zonlicht"},
+                    {   "src": "assets/images/sagradafamilia1.png", "alt": "Het spelende zonlicht"},
+                    {   "src": "assets/images/sagradafamilia10.png", "alt": "Eén van de ramen"},
+                    {   "src": "assets/images/sagradafamilia14.png", "alt": "De geboorte-facade"},
+                    {   "src": "assets/images/sagradafamilia12.png", "alt": "De herders, met lammetjes op de schouders, en hier ook nog wat andere dieren"},
+                    {   "src": "assets/images/sagradafamilia13.png", "alt": "De wijzen uit het oosten (3 koningen)"},
+                    {   "src": "assets/images/sagradafamilia15.png", "alt": "Maria op een ezel voor de vlucht naar Egypte"},
+                    {   "src": "assets/images/sagradafamilia11.png", "alt": "Jezus als jonge timmerman"},
+                    {   "src": "assets/images/sagradafamilia9.png", "alt": "De deuren van de glorie-facade aan de binnenzijde, met in 50 talen 'Geef ons heden ons dagelijks brood'"},
+                    {   "src": "assets/images/sagradafamilia2.png", "alt": "De centrale torens, in het midden met het kruis de toren van Jezus (172,5m), links met de ster de toren van Maria (138m), de andere twee zijn de torens van Matheus en Marcus (135m)"},
+                    {   "src": "assets/images/sagradafamilia19.png", "alt": "Versieringen op kleine torens: brood en druiven(wijn)"},
+                    {   "src": "assets/images/sagradafamilia3.png", "alt": "De lijdens-facade"},
+                    {   "src": "assets/images/sagradafamilia4.png", "alt": "De ingang bij de lijdens-facade, tussen de twee deuren een pilaar met de geseling van Jezus"},
+                    {   "src": "assets/images/sagradafamilia5.png", "alt": "Jezus bij Pilatus"},
+                    {   "src": "assets/images/sagradafamilia6.png", "alt": "Het laatste Avondmaal"},
+                    {   "src": "assets/images/sagradafamilia7.png", "alt": "De kus van Judas, met links daarvan een vierkant waar de getallen langs iedere zijde opgeteld 33 als uitkomst geven (de leeftijd van Jezus toen hij stierf)"},
+                    {   "src": "assets/images/sagradafamilia8.png", "alt": "Petrus na de verloochening van Jezus"},
+                    {   "src": "assets/images/sagradafamilia18.png", "alt": "De lijdens-facade in het licht van de ondergaande zon"},
+                    {   "src": "assets/images/castle4.png", "alt": "Na al deze drukke dagen en vele indrukken ben ik iets verder naar het zuiden gereden, om een paar dagen op deze parkeerplaats te blijven, naast een oude kasteelruïne"},
+                    {   "src": "assets/images/bird.png", "alt": "Bezoek op het dakraam"}
+
+                ]
+            }
+        ]
     }
 
 
