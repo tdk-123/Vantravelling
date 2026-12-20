@@ -864,18 +864,18 @@
             {
                 "type": "gallery",
                 "images": [
-                    {   "src": "assets/images/girona1.png", "alt": "Voorkant van de kathedraal"},
-                    {   "src": "assets/images/girona2.png", "alt": "Mijn camera kan niet alle belichting zo goed aan, maar je ziet hier iets van de breedte van de kathedraal"},
-                    {   "src": "assets/images/girona3.png", "alt": "De bouwstijl is gothisch (12e-13e eeuw), maar de invulling van deze nissen is baroque, een weelderigheid die voor de katholieken deels een reactie was op de soberheid van protestanten"},
-                    {   "src": "assets/images/girona4.png", "alt": "Een origineel glas-in-lood raam uit de 14e eeuw"},
-                    {   "src": "assets/images/girona5.png", "alt": "Voor mij het indrukwekkendste stuk uit het museum, het 'Scheppingstapijt', een kleed van 3,65m bij 4,70m dat het scheppingsverhaal verteld. Ruim 900 jaar oud, en nog zo goed bewaard gebleven"},
-                    {   "src": "assets/images/girona6.png", "alt": "Detail van het tapijt, de vertaling van de Latijnse tekst is: Maar voor Adam werd er geen helper gevonden zoals hijzelf"},
-                    {   "src": "assets/images/girona7.png", "alt": "Tweede detail van het tapijt, met de tekst: Toen liet God een diepe slaap over Adam vallen, en toen hij sliep, nam Hij één van zijn ribben"},
-                    {   "src": "assets/images/girona8.png", "alt": "Ook in het museum, een examplaar van het Beatus boek, een middeleeuws commentaar op het bijbelboek Openbaring"},
-                    {   "src": "assets/images/girona9.png", "alt": "Het Joodse museum beschrijft de bloeiende Joodse gemeenschap die hier ontstond rond het jaar 1000. Dit duurde tot 1492, toen Joden gedwongen werden zich tot het christendom te bekeren"},
-                    {   "src": "assets/images/girona10.png", "alt": "Een Joodse boekrol"},
-                    {   "src": "assets/images/girona11.png", "alt": "Ruïnes van een Romeinse muur op de top van een heuvel"},
-                    {   "src": "assets/images/girona12.png", "alt": "Een andere kerk in Girone, met langs het water herfstkleuren in de winter"}
+                    {   "src": "assets/images/girona1.png", "alt": "Front of the cathedral"},
+                    {   "src": "assets/images/girona2.png", "alt": "My camera is not good in dealing with the lighting, but you're seeing a bit how wide the cathedral is"},
+                    {   "src": "assets/images/girona3.png", "alt": "The building is gothic (12th-13th century), but the content of these side chapels is baroque, an opulance that for catholics was partly a reaction to the sobriety of protestants"},
+                    {   "src": "assets/images/girona4.png", "alt": "An original stained glass window from the 14th century"},
+                    {   "src": "assets/images/girona5.png", "alt": "For me the most impressive piece in the museum, the 'Tapestry of Creation', a carpet measuring 3,65m x 4,70m that tells the story of creation. More than 900 years old, and so well preserved"},
+                    {   "src": "assets/images/girona6.png", "alt": "Detail of the carpet, the translation of the Latin text is: But for Adam there wasn't found a helper like himself"},
+                    {   "src": "assets/images/girona7.png", "alt": "Second detail of the carpet, with the text: Then God brought a deep sleep over Adam, and while he slept, God took one of his ribs"},
+                    {   "src": "assets/images/girona8.png", "alt": "Also in the museum, a copy of the Beatus book, a medieval commentary on the book Revelations in the Bible"},
+                    {   "src": "assets/images/girona9.png", "alt": "The Jewish musem describes the thriving Jewish community that developed here around the year 1000. This lasted until 1492 when Jews were forced to convert to Christianity"},
+                    {   "src": "assets/images/girona10.png", "alt": "A Jewish scrol"},
+                    {   "src": "assets/images/girona11.png", "alt": "Ruins of a Roman wall on top of a hill"},
+                    {   "src": "assets/images/girona12.png", "alt": "Another church in Girona, with along the water autumn colours in winter"}
                 ]
             },
             {
@@ -885,16 +885,16 @@
             {
                 "type": "gallery",
                 "images": [
-                    {   "src": "assets/images/strand4.png", "alt": "Soms moet je over rotsen klauteren om het strand te bereiken, nog ten noorden van Barcelona"},
-                    {   "src": "assets/images/strand2.png", "alt": "En soms is er een ruim strand zoals hier, net ten zuiden van Barcelona"},
-                    {   "src": "assets/images/sunset4.png", "alt": "Zonsondergang"},
+                    {   "src": "assets/images/strand4.png", "alt": "Sometimes you have to climb a few rocks to reach the beach, still to the north of Barcelona"},
+                    {   "src": "assets/images/strand2.png", "alt": "And sometimes there's a wide beach like here, just south of Barcelona"},
+                    {   "src": "assets/images/sunset4.png", "alt": "Sunset"},
                     {   "src": "assets/images/sunset2.png", "alt": "."},
-                    {   "src": "assets/images/sunset3.png", "alt": "Een half uur na zonsondergang"},
-                    {   "src": "assets/images/castle5.png", "alt": "Bergwandeling naar 'Castel d'Ermprunya'"},
-                    {   "src": "assets/images/flowers2.png", "alt": "Bloemen in december"},
-                    {   "src": "assets/images/arc.png", "alt": "Bijzondere rotsformaties"},
-                    {   "src": "assets/images/rock.png", "alt": "Een grot met speciaal gevormd gesteente"},
-                    {   "src": "assets/images/girl.png", "alt": "Ik geef eerlijk toe, dit is de eerste foto die ik voor deze blog van Google gehaald heb. Tijdens het rijden een foto maken van dit kunstwerk op het midden van de rotonde vond ik wat te riskant"}
+                    {   "src": "assets/images/sunset3.png", "alt": "Half an hour after sunset"},
+                    {   "src": "assets/images/castle5.png", "alt": "Hike to 'Castel d'Ermprunya'"},
+                    {   "src": "assets/images/flowers2.png", "alt": "Flowers in December"},
+                    {   "src": "assets/images/arc.png", "alt": "Special rock formations"},
+                    {   "src": "assets/images/rock.png", "alt": "A cave with weirdly shaped stones"},
+                    {   "src": "assets/images/girl.png", "alt": "I will be honest, this is the first picture for this blog taken from Google. But I thought it a bit risky to take a picture of this artwork on the middle of a roundabout while driving"}
                 ]
             },
             {
@@ -904,27 +904,27 @@
             {
                 "type": "gallery",
                 "images": [
-                    {   "src": "assets/images/sagradafamilia21.png", "alt": "De toeristische omgeving buiten"},
-                    {   "src": "assets/images/sagradafamilia16.png", "alt": "Het bos van pilaren met het binnenvallende zonlicht"},
-                    {   "src": "assets/images/sagradafamilia1.png", "alt": "Het spelende zonlicht"},
-                    {   "src": "assets/images/sagradafamilia10.png", "alt": "Eén van de ramen"},
-                    {   "src": "assets/images/sagradafamilia14.png", "alt": "De geboorte-facade"},
-                    {   "src": "assets/images/sagradafamilia12.png", "alt": "De herders, met lammetjes op de schouders, en hier ook nog wat andere dieren"},
-                    {   "src": "assets/images/sagradafamilia13.png", "alt": "De wijzen uit het oosten (3 koningen)"},
-                    {   "src": "assets/images/sagradafamilia15.png", "alt": "Maria op een ezel voor de vlucht naar Egypte"},
-                    {   "src": "assets/images/sagradafamilia11.png", "alt": "Jezus als jonge timmerman"},
-                    {   "src": "assets/images/sagradafamilia9.png", "alt": "De deuren van de glorie-facade aan de binnenzijde, met in 50 talen 'Geef ons heden ons dagelijks brood'"},
-                    {   "src": "assets/images/sagradafamilia2.png", "alt": "De centrale torens, in het midden met het kruis de toren van Jezus (172,5m), links met de ster de toren van Maria (138m), de andere twee zijn de torens van Matheus en Marcus (135m)"},
-                    {   "src": "assets/images/sagradafamilia19.png", "alt": "Versieringen op kleine torens: brood en druiven(wijn)"},
-                    {   "src": "assets/images/sagradafamilia3.png", "alt": "De lijdens-facade"},
-                    {   "src": "assets/images/sagradafamilia4.png", "alt": "De ingang bij de lijdens-facade, tussen de twee deuren een pilaar met de geseling van Jezus"},
-                    {   "src": "assets/images/sagradafamilia5.png", "alt": "Jezus bij Pilatus"},
-                    {   "src": "assets/images/sagradafamilia6.png", "alt": "Het laatste Avondmaal"},
-                    {   "src": "assets/images/sagradafamilia7.png", "alt": "De kus van Judas, met links daarvan een vierkant waar de getallen langs iedere zijde opgeteld 33 als uitkomst geven (de leeftijd van Jezus toen hij stierf)"},
-                    {   "src": "assets/images/sagradafamilia8.png", "alt": "Petrus na de verloochening van Jezus"},
-                    {   "src": "assets/images/sagradafamilia18.png", "alt": "De lijdens-facade in het licht van de ondergaande zon"},
-                    {   "src": "assets/images/castle4.png", "alt": "Na al deze drukke dagen en vele indrukken ben ik iets verder naar het zuiden gereden, om een paar dagen op deze parkeerplaats te blijven, naast een oude kasteelruïne"},
-                    {   "src": "assets/images/bird.png", "alt": "Bezoek op het dakraam"}
+                    {   "src": "assets/images/sagradafamilia21.png", "alt": "The touristic surroundings"},
+                    {   "src": "assets/images/sagradafamilia16.png", "alt": "The forest of pillars with the incoming sunlight"},
+                    {   "src": "assets/images/sagradafamilia1.png", "alt": "The playing sunlight"},
+                    {   "src": "assets/images/sagradafamilia10.png", "alt": "One of the windows"},
+                    {   "src": "assets/images/sagradafamilia14.png", "alt": "The Nativity facade"},
+                    {   "src": "assets/images/sagradafamilia12.png", "alt": "The shephards, with lambs on the shoulders, and here also some other animals"},
+                    {   "src": "assets/images/sagradafamilia13.png", "alt": "The wise men from the east (3 kings)"},
+                    {   "src": "assets/images/sagradafamilia15.png", "alt": "Mary on the donkey to flee to Egypt"},
+                    {   "src": "assets/images/sagradafamilia11.png", "alt": "Jezus as a younge carpenter"},
+                    {   "src": "assets/images/sagradafamilia9.png", "alt": "The doors of the Glory facade from the inside, with in 50 languages 'Our daily bread give us this day'"},
+                    {   "src": "assets/images/sagradafamilia2.png", "alt": "The central towers, in the middel with the cross the tower of Jezus (172,5m), to the left with the star the tower of Maria (138m), the other two are the towers of Mathew and Marc (135m)"},
+                    {   "src": "assets/images/sagradafamilia19.png", "alt": "Decorations on the smaller towers: bread en grapes(wine)"},
+                    {   "src": "assets/images/sagradafamilia3.png", "alt": "The Passion facade"},
+                    {   "src": "assets/images/sagradafamilia4.png", "alt": "The entrance of the Passion facade, between the two doors a column with the flagelation of Jezus"},
+                    {   "src": "assets/images/sagradafamilia5.png", "alt": "Jezus at Pilate"},
+                    {   "src": "assets/images/sagradafamilia6.png", "alt": "The last supper"},
+                    {   "src": "assets/images/sagradafamilia7.png", "alt": "Judas's kiss, with to the left a perfect square, adding the numbers through any line gives 33 (Jezus age when he died)"},
+                    {   "src": "assets/images/sagradafamilia8.png", "alt": "Peter after his denial of Jezus"},
+                    {   "src": "assets/images/sagradafamilia18.png", "alt": "The Passion facade in the light of the setting sun"},
+                    {   "src": "assets/images/castle4.png", "alt": "After all these busy days and many impressions, I drove a bit south, to stay a few days on this parking, next to an old castle."},
+                    {   "src": "assets/images/bird.png", "alt": "A visitor on the roof window"}
 
                 ]
             }
